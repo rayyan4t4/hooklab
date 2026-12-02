@@ -1,0 +1,23 @@
+$ python3 hooklab.py examples/hooks.csv --out ranked.csv
+Rank  Score  Kind   Text — Top reason
+1     70     hook   In 1900, three lighthouse keepers vanished in one night — the search party found this — specificity 25/25: digit; concrete/proper: lighthouse, keepers; time/place marker
+2     70     title  How to Edit Videos Faster in Premiere Pro — clarity 20/20: plain readable structure
+3     65     title  Why Do Some Videos Get No Views? — clarity 20/20: plain readable structure
+4     65     hook   Stop posting at midnight — nobody told you the real reason your views dropped — clarity 20/20: plain readable structure
+5     65     title  The Hidden Truth About Solar Panels in Pakistan — clarity 20/20: plain readable structure
+6     60     title  I Tried Morning Pages for 30 Days in Karachi — specificity 25/25: digit; concrete/proper: Morning, Pages; time/place marker
+7     55     title  7 Mistakes That Kill Your Retention — clarity 20/20: plain readable structure
+8     47     title  You Won't Believe the Proven Secret of 3 Sailors — SHOCKING Gone Wrong!!! — specificity 15/25: digit; concrete/proper: Sailors | penalized: excessive punctuation -5; cliche 'you won't believe' -5; cliche 'gone wrong' -5; cliche 'shocking' -5
+9     40     hook   Welcome back to the channel, today we will talk about stuff — clarity 20/20: plain readable structure
+
+--- ranked.csv ---
+rank,score,text,kind,specificity,curiosity_gap,length_fit,power_words,clarity,top_reason
+1,70,"In 1900, three lighthouse keepers vanished in one night — the search party found this",hook,25,10,15,0,20,"specificity 25/25: digit; concrete/proper: lighthouse, keepers; time/place marker"
+2,70,How to Edit Videos Faster in Premiere Pro,title,15,15,15,5,20,clarity 20/20: plain readable structure
+3,65,Why Do Some Videos Get No Views?,title,10,20,15,0,20,clarity 20/20: plain readable structure
+4,65,Stop posting at midnight — nobody told you the real reason your views dropped,hook,10,15,15,5,20,clarity 20/20: plain readable structure
+5,65,The Hidden Truth About Solar Panels in Pakistan,title,15,5,15,10,20,clarity 20/20: plain readable structure
+6,60,I Tried Morning Pages for 30 Days in Karachi,title,25,0,15,0,20,"specificity 25/25: digit; concrete/proper: Morning, Pages; time/place marker"
+7,55,7 Mistakes That Kill Your Retention,title,15,5,15,0,20,clarity 20/20: plain readable structure
+8,47,You Won't Believe the Proven Secret of 3 Sailors — SHOCKING Gone Wrong!!!,title,15,10,12,10,0,specificity 15/25: digit; concrete/proper: Sailors | penalized: excessive punctuation -5; cliche 'you won't believe' -5; cliche 'gone wrong' -5; cliche 'shocking' -5
+9,40,"Welcome back to the channel, today we will talk about stuff",hook,5,0,15,0,20,clarity 20/20: plain readable structure
